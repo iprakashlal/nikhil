@@ -1,0 +1,101 @@
+{
+  "template": "portfolio",
+  "name": "Nikhil Kamath",
+  "version": 1,
+  "admin": "admin.html",
+  "exportedAt": "2026-11-27T05:40:28.483Z",
+  "generator": "Site Studio",
+  "studioBuild": {
+    "id": "00737bb",
+    "at": "2026-11-26T21:45:43.634Z"
+  },
+  "badge": "1qt9bdp",
+  "menu": {
+    "items": [
+      {
+        "id": "look"
+      },
+      {
+        "id": "velocity"
+      },
+      {
+        "id": "theme"
+      },
+      {
+        "id": "layout",
+        "label": "Menu & sections"
+      },
+      {
+        "id": "menu",
+        "label": "Nested Menu Setup"
+      },
+      {
+        "id": "linkedin"
+      },
+      {
+        "id": "hero"
+      },
+      {
+        "id": "about"
+      },
+      {
+        "id": "skills"
+      },
+      {
+        "id": "work"
+      },
+      {
+        "id": "projects"
+      },
+      {
+        "id": "learning"
+      },
+      {
+        "id": "video"
+      },
+      {
+        "id": "social"
+      },
+      {
+        "id": "contact"
+      },
+      {
+        "id": "static-pages"
+      },
+      {
+        "id": "emails"
+      },
+      {
+        "id": "features"
+      },
+      {
+        "id": "consent"
+      },
+      {
+        "id": "legal"
+      },
+      {
+        "id": "festival"
+      },
+      {
+        "id": "languages"
+      },
+      {
+        "id": "seo"
+      },
+      {
+        "id": "cms"
+      },
+      {
+        "id": "code"
+      },
+      {
+        "id": "backup"
+      },
+      {
+        "id": "account"
+      }
+    ]
+  },
+  "menuV": "zlmmg9"
+}

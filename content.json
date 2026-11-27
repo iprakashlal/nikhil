@@ -1,0 +1,1246 @@
+{
+  "theme": {
+    "bg": "#0B0C0D",
+    "surface": "#151718",
+    "deep": "#000000",
+    "text": "#E8EAEC",
+    "soft": "#8C9196",
+    "line": "#2A2D30",
+    "c1": "#FF6B35",
+    "c2": "#E8EAEC",
+    "c3": "#4CC9F0",
+    "glow": "#4CC9F0",
+    "fontDisplay": "Space Grotesk",
+    "fontBody": "IBM Plex Sans",
+    "radius": 8,
+    "showGrid": true,
+    "showGlow": false,
+    "showNetwork": true,
+    "show3D": false,
+    "showSolids": false,
+    "showTicker": true,
+    "motion": true,
+    "preset": "carbon-lab",
+    "layout": "index",
+    "nav": "side",
+    "cards": "outline",
+    "buttons": "soft",
+    "motionStyle": "skew",
+    "pattern": "checker",
+    "ornament": "none",
+    "heading": "tight",
+    "shead": "number",
+    "width": "wide",
+    "about": "stack",
+    "skills": "rows",
+    "work": "grid",
+    "cursor": "dot",
+    "loader": "counter",
+    "textfx": "letters",
+    "hoverfx": "magnetic",
+    "scrollfx": "progress",
+    "overlay": "none",
+    "introBg": "#000000",
+    "introFg": "#FFFFFF",
+    "introTitle": "",
+    "introFont": "display",
+    "introCase": "upper",
+    "logoRadius": 22,
+    "beltCustom": false,
+    "beltBg": "#E9EEF6",
+    "beltFg": "#111111",
+    "beltDotOne": false,
+    "beltDot": "#3D63FF",
+    "scrollEase": "light",
+    "lineBreaks": "typed",
+    "heroArt": "tilt",
+    "motif": "geometric",
+    "kit": "classic"
+  },
+  "brand": {
+    "logoText": "Nikhil Kamath",
+    "contactLabel": "Contact",
+    "logoFit": "square",
+    "logoSize": 30,
+    "logoOnHero": false,
+    "heroLogoSize": 72,
+    "logoVideo": null,
+    "icon": null,
+    "iconInMenu": true,
+    "iconOnHero": true
+  },
+  "hero": {
+    "eyebrow": "Business Intelligence Engineer and Data Analyst · Tempe, AZ",
+    "firstName": "Nikhil",
+    "lastName": "Kamath",
+    "role": "I help people and teams turn ideas into finished work.",
+    "ctaPrimary": "View the deck ↓",
+    "ctaPrimaryTarget": "work",
+    "ctaPrimaryTargetUrl": "",
+    "ctaSecondary": "",
+    "ctaSecondaryUrl": "",
+    "photo": null,
+    "photoShape": "circle",
+    "meta": [
+      {
+        "value": "6+",
+        "label": "Years of experience"
+      },
+      {
+        "value": "Tempe, AZ",
+        "label": "Based in"
+      }
+    ],
+    "solids": [
+      {
+        "type": "sphere",
+        "color": "c1"
+      },
+      {
+        "type": "cube",
+        "color": "c2"
+      },
+      {
+        "type": "pyramid",
+        "color": "c3"
+      },
+      {
+        "type": "torus",
+        "color": "text"
+      },
+      {
+        "type": "icosahedron",
+        "color": "surface"
+      },
+      {
+        "type": "octahedron",
+        "color": "c1"
+      }
+    ],
+    "graphic": "elements",
+    "slides": {
+      "enabled": false,
+      "items": [],
+      "effect": "fade",
+      "interval": 6,
+      "speed": 1.2,
+      "overlay": 45,
+      "overlayColor": "#000000",
+      "overlayStyle": "left",
+      "textColor": "light",
+      "height": "tall",
+      "dots": true,
+      "arrows": false,
+      "pause": true,
+      "hideArt": true,
+      "artOpacity": 100
+    },
+    "discImage": {
+      "url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23FF6B35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234CC9F0%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22%23151718%22%2F%3E%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23g)%22%20opacity%3D%22.88%22%2F%3E%3Ccircle%20cx%3D%22624%22%20cy%3D%22192%22%20r%3D%22160%22%20fill%3D%22%23fff%22%20opacity%3D%22.18%22%2F%3E%3Ccircle%20cx%3D%22160%22%20cy%3D%22624%22%20r%3D%22240%22%20fill%3D%22%23000%22%20opacity%3D%22.12%22%2F%3E%3Cpath%20d%3D%22M0%20656C160%20560%20304%20720%20463.99999999999994%20640S704%20544%20800%20608V800H0Z%22%20fill%3D%22%23fff%22%20opacity%3D%22.18%22%2F%3E%3Cg%20transform%3D%22translate(168.00000000000003%20144.00000000000003)%20scale(2.32)%22%20fill%3D%22%23fff%22%20opacity%3D%22.92%22%3E%3Cpath%20d%3D%22M100%2030a34%2034%200%201%201%200%2068%2034%2034%200%200%201%200-68Zm-68%20140c0-40%2030-60%2068-60s68%2020%2068%2060Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+    },
+    "discRim": "theme",
+    "discSize": "m",
+    "discMotion": true
+  },
+  "ticker": [
+    "Python",
+    "Machine Learning",
+    "Power BI",
+    "Tableau",
+    "AWS",
+    "SQL",
+    "Big Data",
+    "ETL Automation"
+  ],
+  "sections": [
+    {
+      "id": "about",
+      "visible": true,
+      "navLabel": "About"
+    },
+    {
+      "id": "skills",
+      "visible": true,
+      "navLabel": "Skills"
+    },
+    {
+      "id": "work",
+      "visible": true,
+      "navLabel": "Work"
+    },
+    {
+      "id": "projects",
+      "visible": false,
+      "navLabel": "Projects"
+    },
+    {
+      "id": "learning",
+      "visible": true,
+      "navLabel": "Learning"
+    },
+    {
+      "id": "testimonials",
+      "visible": true,
+      "navLabel": ""
+    },
+    {
+      "id": "wall",
+      "visible": false,
+      "navLabel": ""
+    },
+    {
+      "id": "contact",
+      "visible": true,
+      "navLabel": "Contact"
+    },
+    {
+      "id": "message",
+      "visible": false,
+      "navLabel": ""
+    }
+  ],
+  "about": {
+    "eyebrow": "About",
+    "title": "About me",
+    "lede": "",
+    "storyLabel": "The story",
+    "storyHeading": "I'm Nikhil. *Business Intelligence Engineer and Data Analyst.*",
+    "story": "Nikhil Kamath is a business intelligence engineer and data analyst based in Tempe, AZ.\n\nGet in touch to talk about your project.",
+    "stats": [],
+    "quote": "",
+    "quoteLabel": "Working motto",
+    "factsLabel": "Quick facts",
+    "facts": [
+      {
+        "k": "Focus",
+        "v": "Business Intelligence Engineer and Data Analyst"
+      },
+      {
+        "k": "Based in",
+        "v": "Tempe, AZ"
+      }
+    ]
+  },
+  "skills": {
+    "eyebrow": "Skills",
+    "title": "Six sides of the build.",
+    "lede": "Drag the cube, or pick a skill to turn it to that face.",
+    "items": [
+      {
+        "tag": "01 / Skill",
+        "title": "Python",
+        "body": "Python by Nikhil Kamath. Demonstrated strong technical proficiency, project leadership, and proactive communication skills in analytics and data engineering.",
+        "detail": "",
+        "color": "c1",
+        "shape": "circle"
+      },
+      {
+        "tag": "02 / Skill",
+        "title": "Machine Learning",
+        "body": "Machine Learning by Nikhil Kamath. Demonstrated strong technical proficiency, project leadership, and proactive communication skills in analytics and data engineering.",
+        "detail": "",
+        "color": "surface",
+        "shape": "square"
+      },
+      {
+        "tag": "03 / Skill",
+        "title": "Power BI",
+        "body": "Power BI by Nikhil Kamath. Demonstrated strong technical proficiency, project leadership, and proactive communication skills in analytics and data engineering.",
+        "detail": "",
+        "color": "c2",
+        "shape": "diamond"
+      },
+      {
+        "tag": "04 / Skill",
+        "title": "Tableau",
+        "body": "Tableau by Nikhil Kamath. Demonstrated strong technical proficiency, project leadership, and proactive communication skills in analytics and data engineering.",
+        "detail": "",
+        "color": "c3",
+        "shape": "triangle"
+      },
+      {
+        "tag": "05 / Skill",
+        "title": "AWS",
+        "body": "AWS by Nikhil Kamath. Demonstrated strong technical proficiency, project leadership, and proactive communication skills in analytics and data engineering.",
+        "detail": "",
+        "color": "text",
+        "shape": "hexagon"
+      },
+      {
+        "tag": "06 / Skill",
+        "title": "SQL",
+        "body": "SQL by Nikhil Kamath. Demonstrated strong technical proficiency, project leadership, and proactive communication skills in analytics and data engineering.",
+        "detail": "",
+        "color": "surface",
+        "shape": "ring"
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "Work · 2012 → now",
+    "title": "The deck.",
+    "lede": "Each role stacks on the last. Scroll to deal the cards.",
+    "items": [
+      {
+        "period": "Sep 2020 - Present",
+        "title": "Engineer II (Business Intelligence Engineer)",
+        "org": "University of Phoenix",
+        "orgNote": "",
+        "current": true,
+        "color": "c1",
+        "image": null,
+        "bullets": [
+          "Developed a set of metrics derived from university data that helped increase student persistence by 11%",
+          "Interacting with stakeholders throughout the organization on business engineering and data segmentation initiatives",
+          "Documenting requirements and translating them into actionable reporting using PL/SQL codes for ad hoc reports",
+          "Developed 85% custom Microsoft Power BI dashboards and maintained multiple dashboards for executive leadership"
+        ],
+        "art": [
+          {
+            "type": "circle",
+            "color": "c1"
+          },
+          {
+            "type": "square",
+            "color": "c2"
+          },
+          {
+            "type": "triangle",
+            "color": "c3"
+          }
+        ]
+      },
+      {
+        "period": "Jun 2020 - Sep 2020",
+        "title": "Marketing Data Analyst Intern",
+        "org": "Analytics Consult, LLC",
+        "orgNote": "",
+        "current": false,
+        "color": "c2",
+        "image": null,
+        "bullets": [
+          "Identified top merchants with potential revenue growth by customer segmentation based on revenue lift, leading to 21% customer database growth",
+          "Developed key metrics, KPIs, analytics, and dashboards to provide marketing measurement and drive marketing performance"
+        ],
+        "art": [
+          {
+            "type": "circle",
+            "color": "c1"
+          },
+          {
+            "type": "square",
+            "color": "c2"
+          },
+          {
+            "type": "triangle",
+            "color": "c3"
+          }
+        ]
+      },
+      {
+        "period": "Sep 2019 - Apr 2020",
+        "title": "Data Scientist Intern",
+        "org": "Spotimyze Mobility",
+        "orgNote": "",
+        "current": false,
+        "color": "c3",
+        "image": null,
+        "bullets": [
+          "Reduced 60% of manual tasks by designing data pipelines automated with Python scripts to integrate daily ETL injection into Amazon RDS databases",
+          "Led 40% increase in productivity by managing two interns and prioritizing project backlogs",
+          "Scraped data from multiple sources in Python (Beautiful Soup, Scrapy) for customer segmentation"
+        ],
+        "art": [
+          {
+            "type": "circle",
+            "color": "c1"
+          },
+          {
+            "type": "square",
+            "color": "c2"
+          },
+          {
+            "type": "triangle",
+            "color": "c3"
+          }
+        ]
+      },
+      {
+        "period": "Jun 2016 - Jul 2018",
+        "title": "Web Solution Specialist (Web Analyst)",
+        "org": "Endurance International Group",
+        "orgNote": "",
+        "current": false,
+        "color": "surface",
+        "image": null,
+        "bullets": [
+          "Developed an interactive Tableau dashboard for analyzing inflow of B2B",
+          "Analyzed daily activity stats for the support team, leading to a 21% decrease in the daily number of potential customers sent to them",
+          "Troubleshoot client issues by identifying major process bottlenecks, leading to a 30% reduction in tickets"
+        ],
+        "art": [
+          {
+            "type": "circle",
+            "color": "c1"
+          },
+          {
+            "type": "square",
+            "color": "c2"
+          },
+          {
+            "type": "triangle",
+            "color": "c3"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Selected work.",
+    "lede": "A closer look at things I've built.",
+    "items": []
+  },
+  "learning": {
+    "eyebrow": "Learning",
+    "title": "Education & certifications.",
+    "languagesLabel": "Speaks",
+    "items": [
+      {
+        "period": "Sep 2018 - Apr 2020",
+        "title": "Master of Professional Studies in Analytics",
+        "sub": "Northeastern University, MA",
+        "shape": "circle",
+        "color": "c1"
+      },
+      {
+        "period": "Aug 2012 - May 2016",
+        "title": "Bachelor of Engineering in Information Technology",
+        "sub": "Mumbai University, India",
+        "shape": "square",
+        "color": "c2"
+      }
+    ],
+    "languages": [
+      "English"
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Have a plan? Let's *build it.*",
+    "body": "Write to me and let's see how I can help.",
+    "email": "kamath786@gmail.com",
+    "copyLabel": "Copy email",
+    "links": [
+      {
+        "label": "Email",
+        "url": "mailto:kamath786@gmail.com"
+      }
+    ],
+    "footerLeft": "© 2026 Nikhil Kamath",
+    "footerRight": "Circle · Square · Triangle"
+  },
+  "seo": {
+    "titlePattern": "{page} · {site}",
+    "keywords": "",
+    "author": "",
+    "image": null,
+    "siteUrl": "https://nikhilkamath.info",
+    "themeColor": "",
+    "noindex": false,
+    "googleVerification": "",
+    "meta": [],
+    "title": "Nikhil Kamath · Business Intelligence Engineer and Data Analyst",
+    "description": "Business Intelligence Engineer and Data Analyst in Tempe, AZ."
+  },
+  "velocity": {
+    "status": "Open to work",
+    "menuLabel": "Menu",
+    "preloader": true,
+    "cursor": true,
+    "marquee": true,
+    "scrollLabel": "Scroll to explore",
+    "portraitShape": "arch",
+    "signature": "",
+    "signatureFont": "Great Vibes",
+    "signatureImage": null,
+    "nextLabel": "Next up",
+    "nextTitle": "",
+    "nextDate": "",
+    "nextUrl": "",
+    "messageLabel": "A note from me",
+    "message": "",
+    "showStory": false,
+    "storyTitle": "Moments",
+    "storyLabel": "Along the way",
+    "stories": [
+      {
+        "image": null,
+        "caption": "First project shipped",
+        "year": "2016"
+      },
+      {
+        "image": null,
+        "caption": "Led my first team",
+        "year": "2019"
+      },
+      {
+        "image": null,
+        "caption": "Product launch",
+        "year": "2022"
+      },
+      {
+        "image": null,
+        "caption": "Speaking on stage",
+        "year": "2024"
+      },
+      {
+        "image": null,
+        "caption": "New chapter",
+        "year": "2026"
+      }
+    ],
+    "quotes": [
+      "Start simple. *Keep shipping.*",
+      "Good work is *a habit*, not an accident."
+    ],
+    "showSplit": false,
+    "split": [
+      {
+        "kicker": "On",
+        "title": "the job",
+        "text": "Roles, results and the teams I've worked with.",
+        "target": "work",
+        "image": null
+      },
+      {
+        "kicker": "Off",
+        "title": "the clock",
+        "text": "Side projects, experiments and things I make for fun.",
+        "target": "projects",
+        "image": null
+      }
+    ],
+    "showPartners": false,
+    "partnersKicker": "Worked",
+    "partnersTitle": "with",
+    "partnersText": "Teams, clients and brands I've built things with.",
+    "partners": [
+      {
+        "name": "Company One",
+        "logo": null,
+        "url": ""
+      },
+      {
+        "name": "Company Two",
+        "logo": null,
+        "url": ""
+      },
+      {
+        "name": "Studio Three",
+        "logo": null,
+        "url": ""
+      },
+      {
+        "name": "Agency Four",
+        "logo": null,
+        "url": ""
+      },
+      {
+        "name": "Brand Five",
+        "logo": null,
+        "url": ""
+      },
+      {
+        "name": "Lab Six",
+        "logo": null,
+        "url": ""
+      }
+    ],
+    "footerTagline": "Always building *the next thing.*",
+    "backToTop": "Back to top"
+  },
+  "poweredBy": {
+    "show": true
+  },
+  "testimonials": {
+    "eyebrow": "Kind words",
+    "title": "What people *say*",
+    "items": []
+  },
+  "contactForm": {
+    "on": true,
+    "eyebrow": "Write to me",
+    "title": "Send me a *message*",
+    "submit": "Send message",
+    "askPhone": false
+  },
+  "addons": {
+    "chat": {
+      "on": false,
+      "kind": "whatsapp",
+      "value": "",
+      "label": "Chat with us",
+      "message": "",
+      "side": "right",
+      "showLabel": true,
+      "color": ""
+    },
+    "badge": {
+      "on": true,
+      "text": "Open to work",
+      "api": "",
+      "field": "",
+      "link": "",
+      "side": "left"
+    },
+    "code": [],
+    "api": {
+      "on": false,
+      "url": ""
+    }
+  },
+  "emails": {
+    "signin": {
+      "subject": "",
+      "intro": "",
+      "footer": ""
+    },
+    "enquiry": {
+      "intro": "",
+      "footer": ""
+    },
+    "reply": {
+      "on": false,
+      "subject": "",
+      "message": "",
+      "copy": false
+    }
+  },
+  "festival": {
+    "v": 2,
+    "on": false,
+    "style": "both",
+    "position": "top",
+    "lead": "2",
+    "signoff": true,
+    "preview": "",
+    "items": [
+      {
+        "id": "new-year",
+        "name": "New Year",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "lohri",
+        "name": "Lohri",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "sankranti",
+        "name": "Makar Sankranti / Pongal",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "republic-day",
+        "name": "Republic Day",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "shivratri",
+        "name": "Maha Shivratri",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "holi",
+        "name": "Holi",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "eid-fitr",
+        "name": "Eid ul-Fitr",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "ugadi",
+        "name": "Ugadi / Gudi Padwa",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "baisakhi",
+        "name": "Baisakhi / Vishu / Tamil New Year",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "ram-navami",
+        "name": "Ram Navami",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "easter",
+        "name": "Good Friday and Easter",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "eid-adha",
+        "name": "Eid ul-Adha (Bakrid)",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "buddha-purnima",
+        "name": "Buddha Purnima",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "independence-day",
+        "name": "Independence Day",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "raksha-bandhan",
+        "name": "Raksha Bandhan",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "janmashtami",
+        "name": "Janmashtami",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "ganesh-chaturthi",
+        "name": "Ganesh Chaturthi",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "onam",
+        "name": "Onam",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "gandhi-jayanti",
+        "name": "Gandhi Jayanti",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "navratri",
+        "name": "Navratri and Dussehra",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "diwali",
+        "name": "Diwali",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "guru-nanak",
+        "name": "Guru Nanak Jayanti",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      },
+      {
+        "id": "christmas",
+        "name": "Christmas",
+        "on": true,
+        "from": "",
+        "to": "",
+        "message": ""
+      }
+    ],
+    "custom": []
+  },
+  "consent": {
+    "on": false,
+    "wording": "auto",
+    "try": "",
+    "india": {
+      "title": "Your consent matters",
+      "text": "We use cookies and similar tools to run this website and, with your consent, to understand how it is used and to show you relevant offers. We use your personal data only for the purposes listed here, in line with India's Digital Personal Data Protection Act, 2023. You can withdraw your consent at any time from “Cookie settings”.",
+      "accept": "Accept all",
+      "decline": "Decline",
+      "manage": "Choose purposes",
+      "save": "Save my choices",
+      "extra": "To see, correct or erase your data, or to raise a grievance, contact us using the details on this site. You may also approach the Data Protection Board of India."
+    },
+    "intl": {
+      "title": "We value your privacy",
+      "text": "We use cookies and similar technologies. Necessary ones make the site work. With your permission we also use them to measure visits and to personalise content and ads. You can accept all, reject the non-essential ones or choose by category, and change your mind at any time in “Cookie settings”.",
+      "accept": "Accept all",
+      "decline": "Reject non-essential",
+      "manage": "Manage preferences",
+      "save": "Save preferences",
+      "extra": ""
+    },
+    "policyLabel": "Privacy policy",
+    "policyPage": "",
+    "policyUrl": "",
+    "categories": [
+      {
+        "id": "necessary",
+        "label": "Strictly necessary",
+        "text": "Needed for the site to work: your choices here, your cart and signing in. Always on.",
+        "on": true
+      },
+      {
+        "id": "analytics",
+        "label": "Analytics",
+        "text": "Help us count visits and see which pages are used, so we can improve the site.",
+        "on": true
+      },
+      {
+        "id": "marketing",
+        "label": "Marketing",
+        "text": "Used to show relevant ads and measure campaigns, on this site and others.",
+        "on": true
+      },
+      {
+        "id": "preferences",
+        "label": "Preferences",
+        "text": "Remember settings such as language or region, and run extras like chat boxes and embedded videos.",
+        "on": true
+      }
+    ],
+    "mode": "optin",
+    "showDecline": true,
+    "showManage": true,
+    "equal": true,
+    "closeX": false,
+    "lock": false,
+    "layout": "bar",
+    "position": "bottom",
+    "side": "left",
+    "look": "theme",
+    "months": "6",
+    "version": 1,
+    "reopen": true,
+    "footerLink": true,
+    "reopenLabel": "Cookie settings",
+    "gpc": true,
+    "gcm": false
+  },
+  "video": {
+    "on": false,
+    "url": "",
+    "file": null,
+    "poster": null,
+    "layout": "center",
+    "place": "top",
+    "ratio": "16:9",
+    "eyebrow": "",
+    "title": "",
+    "text": "",
+    "links": [],
+    "auto": false,
+    "controls": true,
+    "round": true
+  },
+  "wall": {
+    "on": false,
+    "network": "instagram",
+    "handle": "",
+    "url": "",
+    "eyebrow": "",
+    "title": "",
+    "text": "",
+    "button": "",
+    "layout": "auto",
+    "cols": "",
+    "shape": "",
+    "captions": "hover",
+    "place": "bottom",
+    "auto": "",
+    "board": "",
+    "count": 12,
+    "items": []
+  },
+  "social": {
+    "on": false,
+    "title": "",
+    "style": "badges",
+    "align": "center",
+    "graphics": "icons",
+    "shape": "circle",
+    "fill": "outline",
+    "size": "m",
+    "items": []
+  },
+  "maintenance": {
+    "on": false,
+    "title": "We'll be back soon",
+    "text": "We're making a few improvements. Please check back in a little while.",
+    "back": "",
+    "button": {
+      "label": "",
+      "url": ""
+    },
+    "contact": "",
+    "look": "page",
+    "showLogo": true
+  },
+  "i18n": {
+    "on": false,
+    "base": {
+      "code": "en",
+      "name": "English"
+    },
+    "langs": [
+      {
+        "code": "hi",
+        "name": "हिन्दी",
+        "on": false
+      },
+      {
+        "code": "mr",
+        "name": "मराठी",
+        "on": false
+      },
+      {
+        "code": "gu",
+        "name": "ગુજરાતી",
+        "on": false
+      },
+      {
+        "code": "pa",
+        "name": "ਪੰਜਾਬੀ",
+        "on": false
+      },
+      {
+        "code": "bn",
+        "name": "বাংলা",
+        "on": false
+      },
+      {
+        "code": "as",
+        "name": "অসমীয়া",
+        "on": false
+      },
+      {
+        "code": "or",
+        "name": "ଓଡ଼ିଆ",
+        "on": false
+      },
+      {
+        "code": "ta",
+        "name": "தமிழ்",
+        "on": false
+      },
+      {
+        "code": "te",
+        "name": "తెలుగు",
+        "on": false
+      },
+      {
+        "code": "kn",
+        "name": "ಕನ್ನಡ",
+        "on": false
+      },
+      {
+        "code": "ml",
+        "name": "മലയാളം",
+        "on": false
+      }
+    ],
+    "t": {},
+    "paths": [
+      "velocity.status",
+      "velocity.menuLabel",
+      "velocity.scrollLabel",
+      "velocity.signature",
+      "velocity.nextLabel",
+      "velocity.nextDate",
+      "velocity.nextTitle",
+      "velocity.messageLabel",
+      "velocity.message",
+      "velocity.storyTitle",
+      "velocity.storyLabel",
+      "velocity.stories.*.caption",
+      "velocity.stories.*.year",
+      "velocity.quotes.*",
+      "velocity.split.*.kicker",
+      "velocity.split.*.title",
+      "velocity.split.*.text",
+      "velocity.partnersKicker",
+      "velocity.partnersTitle",
+      "velocity.partnersText",
+      "velocity.partners.*.name",
+      "velocity.footerTagline",
+      "velocity.backToTop",
+      "brand.logoText",
+      "brand.contactLabel",
+      "sections.*.navLabel",
+      "labels.scrollHint",
+      "labels.project",
+      "labels.available",
+      "labels.dragHint",
+      "labels.listView",
+      "labels.canvasView",
+      "labels.close",
+      "labels.scenes",
+      "labels.stickerHint",
+      "labels.edition",
+      "labels.inThisEdition",
+      "labels.classifieds",
+      "labels.letters",
+      "menu.items.*.label",
+      "menu.items.*.children.*.label",
+      "menu.items.*.children.*.children.*.label",
+      "hero.eyebrow",
+      "hero.firstName",
+      "hero.lastName",
+      "hero.role",
+      "hero.ctaPrimary",
+      "hero.ctaSecondary",
+      "hero.meta.*.value",
+      "hero.meta.*.label",
+      "hero.slides.items.*.title",
+      "hero.slides.items.*.text",
+      "ticker.*",
+      "about.eyebrow",
+      "about.title",
+      "about.lede",
+      "about.storyLabel",
+      "about.storyHeading",
+      "about.story",
+      "about.stats.*.suffix",
+      "about.stats.*.label",
+      "about.quote",
+      "about.quoteLabel",
+      "about.factsLabel",
+      "about.facts.*.k",
+      "about.facts.*.v",
+      "skills.eyebrow",
+      "skills.title",
+      "skills.lede",
+      "skills.items.*.tag",
+      "skills.items.*.title",
+      "skills.items.*.body",
+      "skills.items.*.detail",
+      "work.eyebrow",
+      "work.title",
+      "work.lede",
+      "work.items.*.title",
+      "work.items.*.period",
+      "work.items.*.org",
+      "work.items.*.orgNote",
+      "work.items.*.bullets.*",
+      "projects.eyebrow",
+      "projects.title",
+      "projects.lede",
+      "projects.items.*.title",
+      "projects.items.*.body",
+      "projects.items.*.linkLabel",
+      "projects.items.*.tags.*",
+      "testimonials.eyebrow",
+      "testimonials.title",
+      "testimonials.items.*.quote",
+      "testimonials.items.*.name",
+      "testimonials.items.*.role",
+      "testimonials.items.*.company",
+      "contactForm.eyebrow",
+      "contactForm.title",
+      "contactForm.submit",
+      "learning.eyebrow",
+      "learning.title",
+      "learning.items.*.title",
+      "learning.items.*.period",
+      "learning.items.*.sub",
+      "learning.languagesLabel",
+      "learning.languages.*",
+      "video.eyebrow",
+      "video.title",
+      "video.text",
+      "video.links.*.label",
+      "wall.board",
+      "wall.eyebrow",
+      "wall.title",
+      "wall.text",
+      "wall.button",
+      "wall.items.*.caption",
+      "social.title",
+      "social.items.*.label",
+      "contact.eyebrow",
+      "contact.title",
+      "contact.body",
+      "contact.copyLabel",
+      "contact.links.*.label",
+      "contact.footerLeft",
+      "contact.footerRight",
+      "staticPages.*.title",
+      "staticPages.*.subtitle",
+      "staticPages.*.updated",
+      "staticPages.*.body",
+      "festival.items.*.message",
+      "seo.title",
+      "seo.description",
+      "seo.keywords",
+      "seo.author",
+      "seo.googleVerification",
+      "seo.meta.*.name",
+      "seo.meta.*.content",
+      "consent.india.title",
+      "consent.india.text",
+      "consent.india.accept",
+      "consent.india.decline",
+      "consent.india.manage",
+      "consent.india.save",
+      "consent.india.extra",
+      "consent.intl.title",
+      "consent.intl.text",
+      "consent.intl.accept",
+      "consent.intl.decline",
+      "consent.intl.manage",
+      "consent.intl.save",
+      "consent.intl.extra",
+      "consent.policyLabel",
+      "consent.categories.*.label",
+      "consent.categories.*.text",
+      "legal.name",
+      "legal.address",
+      "legal.cin",
+      "privacy.formText",
+      "maintenance.title",
+      "maintenance.text",
+      "maintenance.back",
+      "maintenance.button.label",
+      "maintenance.contact"
+    ],
+    "ui": [],
+    "auto": true,
+    "place": "menu",
+    "preview": ""
+  },
+  "menu": {
+    "custom": false,
+    "hover": true,
+    "arrows": true,
+    "mobileOpen": false,
+    "items": [
+      {
+        "id": "mi-kbkqd1",
+        "label": "About",
+        "show": true,
+        "to": "about",
+        "page": "",
+        "cat": "",
+        "url": "",
+        "newTab": false,
+        "children": []
+      },
+      {
+        "id": "mi-t2r3z1",
+        "label": "Skills",
+        "show": true,
+        "to": "skills",
+        "page": "",
+        "cat": "",
+        "url": "",
+        "newTab": false,
+        "children": []
+      },
+      {
+        "id": "mi-99g460",
+        "label": "Work",
+        "show": true,
+        "to": "work",
+        "page": "",
+        "cat": "",
+        "url": "",
+        "newTab": false,
+        "children": []
+      },
+      {
+        "id": "mi-yxtr0b",
+        "label": "Learning",
+        "show": true,
+        "to": "learning",
+        "page": "",
+        "cat": "",
+        "url": "",
+        "newTab": false,
+        "children": []
+      }
+    ]
+  },
+  "labels": {
+    "scrollHint": "Scroll to discover",
+    "project": "Project",
+    "available": "Available",
+    "dragHint": "Drag to explore",
+    "listView": "List view",
+    "canvasView": "Canvas view",
+    "close": "Close",
+    "scenes": "A portfolio in {n} scenes",
+    "stickerHint": "Grab a sticker and move it around.",
+    "edition": "Portfolio edition",
+    "inThisEdition": "In this edition",
+    "classifieds": "Classifieds",
+    "letters": "Letters to the editor"
+  },
+  "cms": {
+    "adminPage": "admin"
+  }
+}
