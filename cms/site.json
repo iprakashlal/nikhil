@@ -1,13 +1,13 @@
 {
   "template": "portfolio",
   "name": "Nikhil Kamath",
-  "version": 1,
+  "version": 2,
   "admin": "admin.html",
-  "exportedAt": "2026-11-27T06:26:30.630Z",
+  "exportedAt": "2026-11-27T06:39:10.828Z",
   "generator": "Site Studio",
   "studioBuild": {
-    "id": "625c579",
-    "at": "2026-11-27T06:24:24.255Z"
+    "id": "14a95c5",
+    "at": "2026-11-27T06:30:53.297Z"
   },
   "badge": "1qt9bdp",
   "menu": {
@@ -97,5 +97,12 @@
       }
     ]
   },
-  "menuV": "zlmmg9"
+  "menuV": "zlmmg9",
+  "signin": {
+    "api": "https://picaffectz-db.picaffectz-studio.workers.dev",
+    "site": "mwyjsgm02xp0c",
+    "owner": "iprakashlal",
+    "repo": "nikhil",
+    "branch": "main"
+  }
 }
