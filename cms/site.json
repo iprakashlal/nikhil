@@ -3,11 +3,11 @@
   "name": "Nikhil Kamath",
   "version": 2,
   "admin": "admin.html",
-  "exportedAt": "2026-11-27T23:53:25.999Z",
+  "exportedAt": "2026-11-28T00:12:04.190Z",
   "generator": "Site Studio",
   "studioBuild": {
-    "id": "f5cbd74",
-    "at": "2026-11-27T23:51:55.458Z"
+    "id": "2a78dcc",
+    "at": "2026-11-27T23:55:18.244Z"
   },
   "badge": "1qt9bdp",
   "menu": {
@@ -98,7 +98,7 @@
     ]
   },
   "menuV": "zlmmg9",
-  "pdV": "bzfb82",
+  "pdV": "1pstsqm",
   "signin": {
     "api": "https://picaffectz-db.picaffectz-studio.workers.dev",
     "site": "mwyjsgm02xp0c",
